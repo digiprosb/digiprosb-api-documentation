@@ -538,8 +538,6 @@
       
         
       
-        
-      
     
     
     
@@ -629,35 +627,7 @@
   <span class="md-ellipsis">
     
   
-    Ewallet Open Amount V1
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ewallet/e-wallet-open-amount-v2/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Ewallet Open Amount V2
+    Ewallet Open Amount
   
 
     
@@ -1035,12 +1005,8 @@
 <td><code>POST /inquiry</code> — <strong>PLN Prepaid</strong> (<code>CPLN</code>) example, request &amp; response</td>
 </tr>
 <tr>
-<td><a href="../ewallet/e-wallet-open-amount/">Ewallet Open Amount V1</a></td>
-<td><code>POST /inquiry</code> then <code>POST /payment</code> (V1)</td>
-</tr>
-<tr>
-<td><a href="../ewallet/e-wallet-open-amount-v2/">Ewallet Open Amount V2</a></td>
-<td><code>POST /inquiry</code> then <code>POST /payment</code> (V2)</td>
+<td><a href="../ewallet/e-wallet-open-amount/">Ewallet Open Amount</a></td>
+<td><code>POST /inquiry</code> then <code>POST /payment</code></td>
 </tr>
 </tbody>
 </table>
@@ -1050,7 +1016,7 @@
 <li>Header <strong><code>Authorization: Bearer &lt;JWT&gt;</code></strong></li>
 <li><strong>IP whitelist</strong> for H2H production (see <a href="../02-persiapan-integrasi/">Integration prep</a>)</li>
 </ul>
-<p><strong>Base URL:</strong> <code>https://api.digiprosb.id/reseller/api/v1</code> — inquiry: <code>POST .../inquiry</code></p>
+<p><strong>Base URL:</strong> <code>https://digipro.gw.socx.app/reseller/api/v1</code> — inquiry: <code>POST .../inquiry</code></p>
 <h2 id="recommended-flow">Recommended flow<a class="headerlink" href="#recommended-flow" title="Permanent link">&para;</a></h2>
 <ol>
 <li><strong>Inquiry</strong> → validate customer / get display info (<code>info[]</code>) or bill details.</li>
@@ -1063,8 +1029,7 @@
 </ul>
 <h2 id="links-to-transactions">Links to transactions<a class="headerlink" href="#links-to-transactions" title="Permanent link">&para;</a></h2>
 <p>After inquiry, continue to the page for your category:
-<a href="../ewallet/e-wallet-open-amount/">Ewallet Open Amount V1</a>,
-<a href="../ewallet/e-wallet-open-amount-v2/">Ewallet Open Amount V2</a>,
+<a href="../ewallet/e-wallet-open-amount/">Ewallet Open Amount</a>,
 <a href="../transaksi-direct/pembelian-pulsa-data/">pulsa/data</a>,
 <a href="../game/topup-voucher/">game — Topup Game &amp; Voucher</a>, or
 <a href="../ewallet/ewallet-direct-purchase/">ewallet direct</a>.</p>
