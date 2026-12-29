@@ -3,8 +3,8 @@
 Alur **e-wallet open amount** (inquiry → payment): validasi dan rincian tagihan lewat **`POST /inquiry`**, lalu pembayaran lewat **`POST /payment`**.
 
 **Kode inquiry dan kode payment berbeda**:
-- Inquiry: `DRYN_INQ`
-- Payment: `DRYN02`
+- Inquiry: `DRSB_INQ`
+- Payment: `DRSB04`
 
 
 ## URL & autentikasi
@@ -25,7 +25,7 @@ Content-Type: application/json
 
 | Field | Wajib | Keterangan |
 |-------|-------|------------|
-| `code` | Ya | Kode produk — inquiry: `DRYN_INQ`, payment: `DRYN02` |
+| `code` | Ya | Kode produk — inquiry: `DRSB_INQ`, payment: `DRSB04` |
 | `idpel` | Ya | `{msisdn}#{nominal}` |
 | `request_id` | Ya | ID unik dari sisi Anda |
 
@@ -48,7 +48,7 @@ Contoh:
 
 ```bash
 {
- "code":"DRYN_INQ",
+ "code":"DRSB_INQ",
  "idpel":"089678549508#1000",
  "request_id":"250270202302301"
 }
@@ -59,7 +59,7 @@ Contoh:
 
 ```json
 {
-    "code": "DRYN_INQ",
+    "code": "DRSB_INQ",
     "idpel": "089678549508#1000",
     "request_id": "25027170202302301",
     "product_name": "DANA Denom Bebas",
@@ -86,7 +86,7 @@ Contoh:
 
 ```bash
 {
- "code":"DRYN02",
+ "code":"DRSB04",
  "idpel":"089678549508#1000",
  "request_id":"2578072323871"
 }
@@ -96,7 +96,7 @@ Contoh:
 
 ```json
 {
-    "code": "DRYN02",
+    "code": "DRSB04",
     "idpel": "089678549508#1000",
     "request_id": "257807232323871",
     "product_name": "SALDO DANA BEBAS",
@@ -120,7 +120,7 @@ Contoh:
 
 ## Denom bebas
 
-Untuk produk open amount, gunakan `code` inquiry `DRYN_INQ` dan `code` payment `DRYN02`. Format `idpel` tetap `{msisdn}#{nominal}`. Alur tetap **inquiry → payment**.
+Untuk produk open amount, gunakan `code` inquiry `DRSB_INQ` dan `code` payment `DRSB04`. Format `idpel` tetap `{msisdn}#{nominal}`. Alur tetap **inquiry → payment**.
 
 ## 3. Cek status
 
@@ -146,7 +146,7 @@ https://digipro.gw.socx.app/reseller/api/v1
 
 ```json
 {
-  "code": "DRYN02",
+  "code": "DRSB04",
   "msisdn": "089678549508#1000",
   "request_id": "2578072323871",
   "rc": "00",
@@ -162,7 +162,7 @@ https://digipro.gw.socx.app/reseller/api/v1
 
 ```json
 {
-  "code": "DRYN02",
+  "code": "DRSB04",
   "msisdn": "089678549508#1000",
   "request_id": "2578072323871",
   "rc": "23",

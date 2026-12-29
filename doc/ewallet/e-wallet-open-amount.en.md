@@ -3,8 +3,8 @@
 **E-wallet open amount** flow (inquiry → payment): validate and retrieve bill details via **`POST /inquiry`**, then pay via **`POST /payment`**.
 
 The **inquiry code and payment code are different**:
-- Inquiry: `DRYN_INQ`
-- Payment: `DRYN02`
+- Inquiry: `DRSB_INQ`
+- Payment: `DRSB04`
 
 
 ## URL & authentication
@@ -25,7 +25,7 @@ Content-Type: application/json
 
 | Field | Required | Description |
 |-------|----------|-------------|
-| `code` | Yes | Product code — inquiry: `DRYN_INQ`, payment: `DRYN02` |
+| `code` | Yes | Product code — inquiry: `DRSB_INQ`, payment: `DRSB04` |
 | `idpel` | Yes | `{msisdn}#{nominal}` |
 | `request_id` | Yes | Unique ID from your side |
 
@@ -48,7 +48,7 @@ Example:
 
 ```bash
 {
- "code":"DRYN_INQ",
+ "code":"DRSB_INQ",
  "idpel":"089678549508#1000",
  "request_id":"250270202302301"
 }
@@ -59,7 +59,7 @@ Example:
 
 ```json
 {
-    "code": "DRYN_INQ",
+    "code": "DRSB_INQ",
     "idpel": "089678549508#1000",
     "request_id": "25027170202302301",
     "product_name": "DANA Denom Bebas",
@@ -86,7 +86,7 @@ Example:
 
 ```bash
 {
- "code":"DRYN02",
+ "code":"DRSB04",
  "idpel":"089678549508#1000",
  "request_id":"2578072323871"
 }
@@ -96,7 +96,7 @@ Example:
 
 ```json
 {
-    "code": "DRYN02",
+    "code": "DRSB04",
     "idpel": "089678549508#1000",
     "request_id": "257807232323871",
     "product_name": "SALDO DANA BEBAS",
@@ -120,7 +120,7 @@ Example:
 
 ## Open denomination
 
-For open-amount products, use inquiry `code` `DRYN_INQ` and payment `code` `DRYN02`. The `idpel` format remains `{msisdn}#{nominal}`. The flow remains **inquiry → payment**.
+For open-amount products, use inquiry `code` `DRSB_INQ` and payment `code` `DRSB04`. The `idpel` format remains `{msisdn}#{nominal}`. The flow remains **inquiry → payment**.
 
 ## 3. Check status
 
@@ -146,7 +146,7 @@ https://digipro.gw.socx.app/reseller/api/v1
 
 ```json
 {
-  "code": "DRYN02",
+  "code": "DRSB04",
   "msisdn": "089678549508#1000",
   "request_id": "2578072323871",
   "rc": "00",
@@ -162,7 +162,7 @@ https://digipro.gw.socx.app/reseller/api/v1
 
 ```json
 {
-  "code": "DRYN02",
+  "code": "DRSB04",
   "msisdn": "089678549508#1000",
   "request_id": "2578072323871",
   "rc": "23",
