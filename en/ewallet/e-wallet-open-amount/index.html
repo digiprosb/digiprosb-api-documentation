@@ -1310,8 +1310,8 @@
 <h1 id="ewallet-open-amount">Ewallet Open Amount<a class="headerlink" href="#ewallet-open-amount" title="Permanent link">&para;</a></h1>
 <p><strong>E-wallet open amount</strong> flow (inquiry → payment): validate and retrieve bill details via <strong><code>POST /inquiry</code></strong>, then pay via <strong><code>POST /payment</code></strong>.</p>
 <p>The <strong>inquiry code and payment code are different</strong>:
-- Inquiry: <code>DRYN_INQ</code>
-- Payment: <code>DRYN02</code></p>
+- Inquiry: <code>DRSB_INQ</code>
+- Payment: <code>DRSB04</code></p>
 <h2 id="url-authentication">URL &amp; authentication<a class="headerlink" href="#url-authentication" title="Permanent link">&para;</a></h2>
 <p><strong>Base URL</strong></p>
 <p><div class="highlight"><pre><span></span><code>https://digipro.gw.socx.app/reseller/api/v1
@@ -1333,7 +1333,7 @@ Content-Type: application/json
 <tr>
 <td><code>code</code></td>
 <td>Yes</td>
-<td>Product code — inquiry: <code>DRYN_INQ</code>, payment: <code>DRYN02</code></td>
+<td>Product code — inquiry: <code>DRSB_INQ</code>, payment: <code>DRSB04</code></td>
 </tr>
 <tr>
 <td><code>idpel</code></td>
@@ -1355,14 +1355,14 @@ Content-Type: application/json
 <h3 id="request">Request<a class="headerlink" href="#request" title="Permanent link">&para;</a></h3>
 <p><strong>Endpoint:</strong> <code>POST {base_url}/inquiry</code></p>
 <div class="highlight"><pre><span></span><code><span class="o">{</span>
-<span class="w"> </span><span class="s2">&quot;code&quot;</span>:<span class="s2">&quot;DRYN_INQ&quot;</span>,
+<span class="w"> </span><span class="s2">&quot;code&quot;</span>:<span class="s2">&quot;DRSB_INQ&quot;</span>,
 <span class="w"> </span><span class="s2">&quot;idpel&quot;</span>:<span class="s2">&quot;089678549508#1000&quot;</span>,
 <span class="w"> </span><span class="s2">&quot;request_id&quot;</span>:<span class="s2">&quot;250270202302301&quot;</span>
 <span class="o">}</span>
 </code></pre></div>
 <h3 id="response">Response<a class="headerlink" href="#response" title="Permanent link">&para;</a></h3>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;code&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;DRYN_INQ&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">&quot;code&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;DRSB_INQ&quot;</span><span class="p">,</span>
 <span class="w">    </span><span class="nt">&quot;idpel&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;089678549508#1000&quot;</span><span class="p">,</span>
 <span class="w">    </span><span class="nt">&quot;request_id&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;25027170202302301&quot;</span><span class="p">,</span>
 <span class="w">    </span><span class="nt">&quot;product_name&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;DANA Denom Bebas&quot;</span><span class="p">,</span>
@@ -1382,14 +1382,14 @@ Content-Type: application/json
 <p><strong>Endpoint:</strong> <code>POST {base_url}/payment</code></p>
 <h3 id="request_1">Request<a class="headerlink" href="#request_1" title="Permanent link">&para;</a></h3>
 <div class="highlight"><pre><span></span><code><span class="o">{</span>
-<span class="w"> </span><span class="s2">&quot;code&quot;</span>:<span class="s2">&quot;DRYN02&quot;</span>,
+<span class="w"> </span><span class="s2">&quot;code&quot;</span>:<span class="s2">&quot;DRSB04&quot;</span>,
 <span class="w"> </span><span class="s2">&quot;idpel&quot;</span>:<span class="s2">&quot;089678549508#1000&quot;</span>,
 <span class="w"> </span><span class="s2">&quot;request_id&quot;</span>:<span class="s2">&quot;2578072323871&quot;</span>
 <span class="o">}</span>
 </code></pre></div>
 <h3 id="response_1">Response<a class="headerlink" href="#response_1" title="Permanent link">&para;</a></h3>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;code&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;DRYN02&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">&quot;code&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;DRSB04&quot;</span><span class="p">,</span>
 <span class="w">    </span><span class="nt">&quot;idpel&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;089678549508#1000&quot;</span><span class="p">,</span>
 <span class="w">    </span><span class="nt">&quot;request_id&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;257807232323871&quot;</span><span class="p">,</span>
 <span class="w">    </span><span class="nt">&quot;product_name&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;SALDO DANA BEBAS&quot;</span><span class="p">,</span>
@@ -1411,7 +1411,7 @@ Content-Type: application/json
 <span class="p">}</span>
 </code></pre></div>
 <h2 id="open-denomination">Open denomination<a class="headerlink" href="#open-denomination" title="Permanent link">&para;</a></h2>
-<p>For open-amount products, use inquiry <code>code</code> <code>DRYN_INQ</code> and payment <code>code</code> <code>DRYN02</code>. The <code>idpel</code> format remains <code>{msisdn}#{nominal}</code>. The flow remains <strong>inquiry → payment</strong>.</p>
+<p>For open-amount products, use inquiry <code>code</code> <code>DRSB_INQ</code> and payment <code>code</code> <code>DRSB04</code>. The <code>idpel</code> format remains <code>{msisdn}#{nominal}</code>. The flow remains <strong>inquiry → payment</strong>.</p>
 <h2 id="3-check-status">3. Check status<a class="headerlink" href="#3-check-status" title="Permanent link">&para;</a></h2>
 <p>Retrieve the current transaction status by <code>request_id</code>.</p>
 <p><strong>Base URL</strong></p>
@@ -1425,7 +1425,7 @@ Content-Type: application/json
 </code></pre></div>
 <h3 id="success-response">Success response<a class="headerlink" href="#success-response" title="Permanent link">&para;</a></h3>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;code&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;DRYN02&quot;</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">&quot;code&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;DRSB04&quot;</span><span class="p">,</span>
 <span class="w">  </span><span class="nt">&quot;msisdn&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;089678549508#1000&quot;</span><span class="p">,</span>
 <span class="w">  </span><span class="nt">&quot;request_id&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;2578072323871&quot;</span><span class="p">,</span>
 <span class="w">  </span><span class="nt">&quot;rc&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;00&quot;</span><span class="p">,</span>
@@ -1438,7 +1438,7 @@ Content-Type: application/json
 </code></pre></div>
 <h3 id="failed-response">Failed response<a class="headerlink" href="#failed-response" title="Permanent link">&para;</a></h3>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;code&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;DRYN02&quot;</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">&quot;code&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;DRSB04&quot;</span><span class="p">,</span>
 <span class="w">  </span><span class="nt">&quot;msisdn&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;089678549508#1000&quot;</span><span class="p">,</span>
 <span class="w">  </span><span class="nt">&quot;request_id&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;2578072323871&quot;</span><span class="p">,</span>
 <span class="w">  </span><span class="nt">&quot;rc&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;23&quot;</span><span class="p">,</span>
