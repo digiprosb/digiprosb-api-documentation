@@ -7,7 +7,7 @@ Digiprosb provides a reseller API for prepaid transactions over a host-to-host c
 ### Base URL
 
 ```
-https://api.digiprosb.id/reseller/api/v1
+https://digipro.gw.socx.app/reseller/api/v1
 ```
 
 ### Authentication
@@ -108,5 +108,5 @@ sequenceDiagram
 - Purchase game: [Game & Voucher Topup](game/topup-voucher.md)
 - Purchase ewallet: [Ewallet Direct Purchase](ewallet/ewallet-direct-purchase.md)
 - PLN Prepaid: [PLN Prepaid](pln-prepaid.md)
-- E-wallet open amount (inquiry → payment): [Ewallet Open Amount V1](ewallet/e-wallet-open-amount.md) · [Ewallet Open Amount V2](ewallet/e-wallet-open-amount-v2.md)
+- E-wallet open amount (inquiry → payment): [Ewallet Open Amount](ewallet/e-wallet-open-amount.md)
 - Callback (final result): [Callback](callback.md)

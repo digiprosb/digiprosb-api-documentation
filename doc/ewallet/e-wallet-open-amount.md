@@ -1,8 +1,10 @@
-# Ewallet Open Amount V1
+# Ewallet Open Amount
 
-Alur **e-wallet open amount V1** (inquiry → payment): validasi dan rincian tagihan lewat **`POST /inquiry`**, lalu pembayaran lewat **`POST /payment`**.
+Alur **e-wallet open amount** (inquiry → payment): validasi dan rincian tagihan lewat **`POST /inquiry`**, lalu pembayaran lewat **`POST /payment`**.
 
-> Versi baru: [Ewallet Open Amount V2](e-wallet-open-amount-v2.md)
+**Kode inquiry dan kode payment berbeda**:
+- Inquiry: `DRYN_INQ`
+- Payment: `DRYN02`
 
 
 ## URL & autentikasi
@@ -10,7 +12,7 @@ Alur **e-wallet open amount V1** (inquiry → payment): validasi dan rincian tag
 **Base URL**
 
 ```
-https://api.digiprosb.id/reseller/api/v1
+https://digipro.gw.socx.app/reseller/api/v1
 ```
 **Header**      
 
@@ -23,7 +25,7 @@ Content-Type: application/json
 
 | Field | Wajib | Keterangan |
 |-------|-------|------------|
-| `code` | Ya | Kode produk, contoh: `DANA` |
+| `code` | Ya | Kode produk — inquiry: `DRYN_INQ`, payment: `DRYN02` |
 | `idpel` | Ya | `{msisdn}#{nominal}` |
 | `request_id` | Ya | ID unik dari sisi Anda |
 
@@ -46,7 +48,7 @@ Contoh:
 
 ```bash
 {
- "code":"SDANA_BEBAS",
+ "code":"DRYN_INQ",
  "idpel":"089678549508#1000",
  "request_id":"250270202302301"
 }
@@ -57,7 +59,7 @@ Contoh:
 
 ```json
 {
-    "code": "DANA_BEBAS",
+    "code": "DRYN_INQ",
     "idpel": "089678549508#1000",
     "request_id": "25027170202302301",
     "product_name": "DANA Denom Bebas",
@@ -84,7 +86,7 @@ Contoh:
 
 ```bash
 {
- "code":"SDANA_BEBAS",
+ "code":"DRYN02",
  "idpel":"089678549508#1000",
  "request_id":"2578072323871"
 }
@@ -94,7 +96,7 @@ Contoh:
 
 ```json
 {
-    "code": "",
+    "code": "DRYN02",
     "idpel": "089678549508#1000",
     "request_id": "257807232323871",
     "product_name": "SALDO DANA BEBAS",
@@ -118,7 +120,7 @@ Contoh:
 
 ## Denom bebas
 
-Untuk produk open amount, `code` dan format `idpel` mengikuti katalog (contoh `CDANA`, `DANA_BEBAS`). Alur tetap **inquiry → payment**; lihat contoh inquiry di [Denom bebas](dana-inquiry-denom-bebas.md).
+Untuk produk open amount, gunakan `code` inquiry `DRYN_INQ` dan `code` payment `DRYN02`. Format `idpel` tetap `{msisdn}#{nominal}`. Alur tetap **inquiry → payment**.
 
 ## 3. Cek status
 
@@ -144,7 +146,7 @@ https://digipro.gw.socx.app/reseller/api/v1
 
 ```json
 {
-  "code": "SDANA_BEBAS",
+  "code": "DRYN02",
   "msisdn": "089678549508#1000",
   "request_id": "2578072323871",
   "rc": "00",
@@ -160,7 +162,7 @@ https://digipro.gw.socx.app/reseller/api/v1
 
 ```json
 {
-  "code": "SDANA_BEBAS",
+  "code": "DRYN02",
   "msisdn": "089678549508#1000",
   "request_id": "2578072323871",
   "rc": "23",

@@ -7,7 +7,7 @@ Di luar fokus **direct purchase**, tetapi tercantum di spesifikasi sumber untuk 
 **Base URL**
 
 ```
-https://api.digiprosb.id/reseller/api/v1
+https://digipro.gw.socx.app/reseller/api/v1
 ```
 
 **Header**

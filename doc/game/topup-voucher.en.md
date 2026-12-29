@@ -7,7 +7,7 @@ Game purchase (`POST /purchase`) — three categories, each with sample **reques
 **Endpoint**
 
 ```
-https://api.digiprosb.id/reseller/api/v1/purchase
+https://digipro.gw.socx.app/reseller/api/v1/purchase
 ```
 
 **Header**

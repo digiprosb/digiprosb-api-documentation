@@ -7,7 +7,7 @@ Real-time check of the reseller deposit balance.
 **Base URL**
 
 ```
-https://api.digiprosb.id/reseller/api/v1
+https://digipro.gw.socx.app/reseller/api/v1
 ```
 
 **Header**

@@ -7,8 +7,7 @@ Bagian ini mendokumentasikan endpoint **inquiry** (cek data pelanggan / informas
 | Halaman | Keterangan |
 |---------|------------|
 | [PLN Prepaid](../pln-prepaid.md) | `POST /inquiry` — contoh **PLN Prabayar** (`CPLN`), request & response |
-| [Ewallet Open Amount V1](../ewallet/e-wallet-open-amount.md) | `POST /inquiry` lalu `POST /payment` (V1) |
-| [Ewallet Open Amount V2](../ewallet/e-wallet-open-amount-v2.md) | `POST /inquiry` lalu `POST /payment` (V2) |
+| [Ewallet Open Amount](../ewallet/e-wallet-open-amount.md) | `POST /inquiry` lalu `POST /payment` |
 
 ## Autentikasi & jaringan
 
@@ -17,7 +16,7 @@ Sama seperti API reseller lainnya:
 - Header **`Authorization: Bearer <JWT>`**
 - **Whitelist IP** untuk H2H production (lihat [Persiapan integrasi](../02-persiapan-integrasi.md))
 
-**Base URL:** `https://api.digiprosb.id/reseller/api/v1` — inquiry: `POST .../inquiry`
+**Base URL:** `https://digipro.gw.socx.app/reseller/api/v1` — inquiry: `POST .../inquiry`
 
 ## Alur disarankan
 
@@ -32,8 +31,7 @@ Sama seperti API reseller lainnya:
 ## Link ke transaksi
 
 Setelah inquiry, lanjut ke halaman sesuai kategori:
-[Ewallet Open Amount V1](../ewallet/e-wallet-open-amount.md),
-[Ewallet Open Amount V2](../ewallet/e-wallet-open-amount-v2.md),
+[Ewallet Open Amount](../ewallet/e-wallet-open-amount.md),
 [pulsa/data](../transaksi-direct/pembelian-pulsa-data.md),
 [game — Topup Game & Voucher](../game/topup-voucher.md), atau
 [ewallet direct](../ewallet/ewallet-direct-purchase.md).

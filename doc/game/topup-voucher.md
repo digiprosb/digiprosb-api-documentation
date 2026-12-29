@@ -7,7 +7,7 @@ Purchase game (`POST /purchase`) — tiga kategori, masing-masing dengan contoh 
 **Endpoint**
 
 ```
-https://api.digiprosb.id/reseller/api/v1/purchase
+https://digipro.gw.socx.app/reseller/api/v1/purchase
 ```
 
 **Header**

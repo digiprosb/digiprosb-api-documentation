@@ -7,7 +7,7 @@ Prepaid transactions (pulsa and data) via `POST /purchase` — sample **request*
 **Base URL**
 
 ```
-https://api.digiprosb.id/reseller/api/v1
+https://digipro.gw.socx.app/reseller/api/v1
 ```
 
 **Header**

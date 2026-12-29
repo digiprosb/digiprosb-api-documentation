@@ -4,7 +4,6 @@
 
 A callback is a method in which a system automatically sends information or a notification to a predetermined URL after a process or transaction has finished processing.
 
-
 ## HTTP Request
 
 | Property | Value |
